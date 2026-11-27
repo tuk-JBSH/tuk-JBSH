@@ -1,4 +1,4 @@
-## Hi there 👋
+## Have a good day!
 
 <!--
 **tuk-JBSH/tuk-JBSH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- I'm currently solving coding test and preparing for employment.
+- I'm a student on Tech University of Korea, Senior, 2nd Semester. 
+- My status: 🫨
+- 📫 How to reach me:
+  - e-mail: une0825@tukorea.ac.kr
+  - notion : https://vvdstudy.notion.site/tuk-jbsh-notion?source=copy_link
